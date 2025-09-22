@@ -1,0 +1,78 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    background-image: url(https://i.imgur.com/qc8B5VT.jpg); /*Alterei o background e ja deu uma cara bem melhor pra minha pagina*/
+    background-size: cover;
+    background-position: center; /* alterei de "center" para "left" mas não notei nenhuma mudança drástica até alterar o Display, mas não gostei do resultado devido ao vácuo que ficou do lado direito */ 
+    margin: 0;
+    padding: 0%;
+    display: flex; /* de "flex" para "box" e então "flex" de novo*/
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* deixei preto e vermelho para combinar com o tema do personagem */
+.ficha-container {
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgb(255, 0, 0);
+    max-width: 600px;
+    padding: 30px;
+    text-align: center;
+}
+
+/* dobrei o tamanho da imagem, apenas para testar a funcionalidade */
+.personagem-foto {
+    width: 300px;
+    height: 300px;
+    border-radius: 60%; 
+    border: 3px solid #b30000;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Apenas a cor foi alterada*/
+.personagem-nome {
+    color: #ff3333;
+    font-size: 2.5em;
+    margin: 10px 0 5px;
+   
+}
+
+.personagem-titulo {
+    color: #ffcc00;
+    font-size: 1.2em;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Estilo para a biografia */
+.ficha-bio p {
+    line-height: 1.6;
+    color: #f2f2f2;
+}
+
+/* Estilo para a lista de habilidades */
+.ficha-habilidades h2 {
+    margin-top: 20px;
+    color: #ffcc00;
+    border-bottom: 2px solid #ff3333;
+    padding-bottom: 5px;
+}
+
+.ficha-habilidades ul {
+    list-style: none;
+    padding: 0;
+}
+
+.ficha-habilidades li {
+    background-color: rgba(255, 51, 51, 0.1);
+    border: 1px solid #ff3333;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    color: #fff;
+    text-shadow: 1px 1px 3px black;
+}
